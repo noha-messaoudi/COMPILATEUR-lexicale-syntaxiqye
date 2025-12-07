@@ -1,0 +1,48 @@
+public class _Exemple_Grammaire {
+    // Attributs avec visibilité
+    protected  int compteur = 0;
+    private String nom = "Noha";
+    public boolean actif = true;
+    // Méthode avec un paramètre int et un switch
+    public static void afficherMessage(int valeur) {
+        switch (valeur) {
+            case 1:
+                System.out.println("Premier cas");
+                break;
+            case 2:
+                System.out.println("Deuxième cas");
+                break;
+            default:
+                System.out.println("Cas par défaut");
+        }
+    }
+// ✅ Nouvelle méthode pour tester la comparaison
+    public static void testerComparaison(int a, int b) {
+        if (a == b){ 
+            System.out.println("a est égal à b");
+        }
+        if (a != b) {
+            System.out.println("a est différent de b");
+        }
+        if (a > b) {
+            System.out.println("a est supérieur à b");
+        }
+        if (a < b) {
+            System.out.println("a est inférieur à b");
+        }
+    }
+
+    // Méthode principale
+    public static void main(String[] args) {
+        int x = 2; // ✅ variable locale sans visibilité
+        String message = "Test du switch";
+        System.out.println(message);
+
+        afficherMessage(x);
+// ✅ Appel de la méthode de comparaison
+        testerComparaison(x,5);
+    }
+}
+
+
+
